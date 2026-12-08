@@ -48,3 +48,6 @@ Westhaven is an alternate rectangular grid with configurable street coordinates,
 
 ## 2026-12-08 — Embedded preview
 Preview query mode hides scenario, editing and navigation overlays without changing the normal controls. Scenario names no longer appear in the heading or management labels. Validation: 201 tests passed; production build passed; browser verified city-only preview, normal controls and absent scenario heading; no browser console errors.
+
+## 2026-12-08 — Preview context restored
+Restored branding, city description, live statistics and footer in preview mode. Editing controls remain hidden and the Riverbend heading remains removed. CSS-only correction; production build checked.

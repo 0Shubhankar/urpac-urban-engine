@@ -36,3 +36,6 @@
 
 ## 2026-12-08 — Website preview
 Added ?preview=1 to hide interface overlays in embedded previews. Removed the scenario name from the visible interface and management labels; legacy save format identifiers are preserved.
+
+## 2026-12-08 — Preview context restored
+Restored branding, city description, live statistics and footer in preview mode. Editing controls remain hidden and the Riverbend heading remains removed. CSS-only correction; production build checked.

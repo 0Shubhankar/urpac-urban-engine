@@ -1035,5 +1035,5 @@ nav:has(#engine-settings[open]){
  }
 }
 
-/* Embedded website preview: show the city without interface overlays. */
-html.engine-preview body>header,html.engine-preview .location,html.engine-preview body>nav,html.engine-preview body>footer,html.engine-preview #construction-panel,html.engine-preview #selection{display:none!important}
+/* Embedded preview retains identity and city context, hiding editing controls. */
+html.engine-preview body>nav,html.engine-preview #construction-panel,html.engine-preview #selection{display:none!important}
