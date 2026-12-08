@@ -456,7 +456,7 @@ export function attachCityManagement(engine){
 
   const name=get('snapshot-name')
    .value.trim()||
-   'Riverbend '+new Date()
+   'City '+new Date()
     .toLocaleString();
 
   const id=storage.saveNamed(
@@ -494,7 +494,7 @@ export function attachCityManagement(engine){
  function exportCity(){
 
   const json=JSON.stringify(
-   currentSave('Riverbend export'),
+   currentSave('City export'),
    null,2
   );
 
@@ -510,7 +510,7 @@ export function attachCityManagement(engine){
   link.href=url;
 
   link.download=
-   'Riverbend-'+
+   'City-'+
    new Date().toISOString().slice(0,10)+
    '.json';
 
@@ -527,10 +527,10 @@ export function attachCityManagement(engine){
  function resetCity(){
 
   if(!window.confirm(
-   'Reset Riverbend to its original state? Save a snapshot first if you want to keep your changes.'
+   'Reset City to its original state? Save a snapshot first if you want to keep your changes.'
   ))return;
 
-  const save=currentSave('Original Riverbend');
+  const save=currentSave('Original City');
 
   save.state=baseline;
   save.history=[];
@@ -539,7 +539,7 @@ export function attachCityManagement(engine){
 
   applySave(save);
 
-  tell('Original Riverbend restored.');
+  tell('Original City restored.');
  }
 
  const actions={
@@ -626,7 +626,7 @@ export function attachCityManagement(engine){
 
  engine.cityManagement={
   inventory:()=>inventory(engine.state),
-  exportState:()=>currentSave('Riverbend'),
+  exportState:()=>currentSave('City'),
   loadState:applySave
  };
 

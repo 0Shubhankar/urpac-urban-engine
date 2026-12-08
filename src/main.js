@@ -11,7 +11,8 @@ import {attachConstruction}
 import './styles/main.css';
 import defaultConfig from '../scenarios/default-city.json';
 const config=defaultConfig;
-document.querySelector('.location h1').textContent=config.name;
+const previewMode=new URLSearchParams(location.search).get('preview')==='1';
+document.documentElement.classList.toggle('engine-preview',previewMode);
 document.querySelector('#seed').textContent=`SEED ${config.seed}`;
 import {CityEngine} from './core/CityEngine.js';
 const panel=document.querySelector('#selection');

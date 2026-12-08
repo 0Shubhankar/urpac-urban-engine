@@ -45,3 +45,6 @@ Based on the newest working source in UUE_Current_Source.zip, not the older nest
 
 ### U0.2 development increment 1
 Westhaven is an alternate rectangular grid with configurable street coordinates, district grid and park block indices. Fixed 1200 m boundary and straight central 110 m river remain. Config validation constrains the grid; irregular streets, curved rivers and expanded roof/facade types are not implemented. Riverbend remains the default. Scenario selection uses `?city=westhaven` and preserves diagnostics query parameters. 16 Node tests pass, including spatial checks across 30 seeds per scenario. Production build attempted but blocked by missing Linux Rollup binary; visual/mobile/FPS acceptance pending. No deployment attempted. Keep U0.1 main intact pending review.
+
+## 2026-12-08 — Embedded preview
+Preview query mode hides scenario, editing and navigation overlays without changing the normal controls. Scenario names no longer appear in the heading or management labels. Validation: 201 tests passed; production build passed; browser verified city-only preview, normal controls and absent scenario heading; no browser console errors.
